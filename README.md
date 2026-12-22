@@ -8,6 +8,6 @@ Carte interactive réalisée dans le cadre du cours **Diagnostic de projets mark
 
 Cliquez sur un point pour voir le gîte et ouvrir sa fiche. Source : fiches grandsgites.com, relevé de décembre 2026.
 
-Voir la carte : https://vicmrtss.github.io/carte-grands-gites/
+Voir la carte : https://vicmrtss.github.io/concurrent-grange-ouverte/
 
 Jules Payet, Gaëlle Bourret et Victor Martins.
